@@ -1,0 +1,15 @@
+{
+  "product": "complet",
+  "version": "1.3.3",
+  "fr": [
+    "Neko peut vous pr\u00E9venir au d\u00E9marrage quand une nouvelle version existe, si vous l\u0027acceptez.",
+    "Mise \u00E0 jour en un clic \u00E0 partir du ZIP t\u00E9l\u00E9charg\u00E9. Vos comptes, vos jeux et vos r\u00E9glages restent en place.",
+    "Une copie de vos donn\u00E9es est faite avant chaque mise \u00E0 jour. Si la nouvelle version ne s\u0027ouvre pas, l\u0027ancienne revient."
+  ],
+  "en": [
+    "Neko can tell you at startup when a new version exists, if you agree.",
+    "One-click update from the downloaded ZIP. Your accounts, games and settings stay in place.",
+    "Your data is copied before each update. If the new version does not open, the old one comes back."
+  ],
+  "signature": "xvxMCuJJNbx1B5S2BNBeZeghkOgvcloHVuSY/rzmA7I8mU0uwiJqs\u002BmklQDt4Fr8QkToBHVZYXAxgfy9Pl2vBA=="
+}
