@@ -1,15 +1,15 @@
 {
   "product": "lite",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "fr": [
-    "La liste de jeux se partage s\u00E9par\u00E9ment du ZIP pour rester compatible avec Lite 1.3.3.",
-    "Le guide pr\u00E9cise comment installer une mise \u00E0 jour et conserver les donn\u00E9es.",
-    "L\u2019avertissement du mode multi-compte suit la langue choisie."
+    "L\u0027accueil Lite ne capture plus les fen\u00EAtres Roblox sans les afficher.",
+    "Un mode \u00C9conomie et les mesures de m\u00E9moire vid\u00E9o sont accessibles dans Param\u00E8tres.",
+    "Les relev\u00E9s GPU r\u00E9utilisent les compteurs d\u00E9j\u00E0 analys\u00E9s."
   ],
   "en": [
-    "Game lists are shared separately from the ZIP for compatibility with Lite 1.3.3.",
-    "The guide explains how to update and keep local data.",
-    "The multiple account warning follows the selected language."
+    "Lite Home no longer captures Roblox windows it does not display.",
+    "Economy mode and video memory readings are available in Settings.",
+    "GPU sampling reuses previously parsed counters."
   ],
-  "signature": "uG\u002Bjhk5VircJtR\u002Bpg\u002BtmGpHyR\u002BhG5CodRHaohW9RVG0VNGv91UYQmBMQVfekWm5m2ekHbLdx7z2CbMt8/YQdvw=="
+  "signature": "AmRWOmP2VHZJENPzAcA8pdAc0fLdAs5hfHv/\u002B76OJToWx7GX9QlQkR3GO9lQ18SVMhaIA8CWZkBwo4wOAXXnmw=="
 }
