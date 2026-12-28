@@ -1,15 +1,41 @@
 {
   "product": "lite",
-  "version": "1.3.5",
+  "version": "2.0.0",
   "fr": [
-    "L\u0027accueil Lite ne capture plus les fen\u00EAtres Roblox sans les afficher.",
-    "Un mode \u00C9conomie et les mesures de m\u00E9moire vid\u00E9o sont accessibles dans Param\u00E8tres.",
-    "Les relev\u00E9s GPU r\u00E9utilisent les compteurs d\u00E9j\u00E0 analys\u00E9s."
+    "Shield : les alertes rouges suspendent les nouveaux lancements ; les mots isol\u00E9s \u00AB avertissement \u00BB et \u00AB warning \u00BB restent orange.",
+    "Une preuve de connexion ant\u00E9rieure ne suffit plus \u00E0 lever une pause de s\u00E9curit\u00E9.",
+    "Neko laisse les fen\u00EAtres au compte non confirm\u00E9 ouvertes, avec une explication, et refuse d\u0027associer deux fois le m\u00EAme compte.",
+    "L\u2019arr\u00EAt d\u2019urgence annule aussi les lancements encore en attente, sans fermer les clients actifs.",
+    "Option de lancement progressif, d\u00E9sactiv\u00E9e par d\u00E9faut : 15 secondes apr\u00E8s la v\u00E9rification du compte pr\u00E9c\u00E9dent, avec contr\u00F4le de la m\u00E9moire.",
+    "Les mises \u00E0 jour rev\u00E9rifient la fiche sign\u00E9e au relais ; une r\u00E9cup\u00E9ration incompl\u00E8te est signal\u00E9e sans relance.",
+    "Les pauses de s\u00E9curit\u00E9 sont conserv\u00E9es lors des restaurations et red\u00E9marrages.",
+    "Les sauvegardes incompl\u00E8tes indiquent les cat\u00E9gories affect\u00E9es sans exposer de noms ni chemins.",
+    "Les \u00E9critures interrompues des journaux et de la liste des versions valid\u00E9es sont mieux prot\u00E9g\u00E9es.",
+    "Les avatars sont r\u00E9cup\u00E9r\u00E9s uniquement depuis les domaines pr\u00E9vus, sans cookies ni redirections.",
+    "Le suivi des priorit\u00E9s est li\u00E9 aux sessions ; une option, d\u00E9sactiv\u00E9e par d\u00E9faut, garde les secondaires d\u00E9j\u00E0 r\u00E9duits en priorit\u00E9 r\u00E9duite quand le principal s\u0027arr\u00EAte.",
+    "Les observations et captures facultatives sont limit\u00E9es en mode \u00E9conomie et les relev\u00E9s r\u00E9utilisent les mesures disponibles.",
+    "Les grandes biblioth\u00E8ques pr\u00E9parent uniquement les fiches de la page demand\u00E9e.",
+    "Les commandes sont mieux identifi\u00E9es pour le clavier et les lecteurs d\u2019\u00E9cran ; textes et rep\u00E8res FR/EN am\u00E9lior\u00E9s.",
+    "Lite conserve son interface simplifi\u00E9e, son catalogue s\u00E9par\u00E9 et ses propres donn\u00E9es ; aucun nouveau module r\u00E9serv\u00E9 \u00E0 la version compl\u00E8te.",
+    "Les gains r\u00E9els d\u00E9pendent de la configuration et des jeux. Les essais sur de vrais comptes restent \u00E0 r\u00E9aliser."
   ],
   "en": [
-    "Lite Home no longer captures Roblox windows it does not display.",
-    "Economy mode and video memory readings are available in Settings.",
-    "GPU sampling reuses previously parsed counters."
+    "Shield: red alerts pause new launches; the isolated words warning and avertissement remain orange.",
+    "An older connection proof is no longer sufficient to lift a safety pause.",
+    "Neko leaves windows with unconfirmed accounts open and explains why, and rejects duplicate account attachments.",
+    "Emergency stop also cancels pending launches, without closing active clients.",
+    "Optional progressive launch, off by default: 15 seconds after checking the previous account, with a memory check.",
+    "Updates recheck the signed manifest at the relay; incomplete recovery is reported without restarting.",
+    "Safety pauses are preserved through restores and restarts.",
+    "Incomplete backups identify affected categories without exposing names or paths.",
+    "Interrupted journal writes and the list of validated versions are better protected.",
+    "Avatar requests are limited to the intended domains, without cookies or redirects.",
+    "Priority tracking follows sessions; an option, off by default, keeps already reduced secondary accounts at reduced priority when the main account stops.",
+    "Optional observations and captures are limited in economy mode, and monitoring reuses available readings.",
+    "Large libraries prepare only the cards on the requested page.",
+    "Controls have clearer keyboard and screen-reader labels; French and English text and focus indicators are improved.",
+    "Lite keeps its simplified interface, separate catalogue and own data; no full-edition modules are added.",
+    "Actual gains depend on hardware and games. Real-account testing remains outstanding."
   ],
-  "signature": "AmRWOmP2VHZJENPzAcA8pdAc0fLdAs5hfHv/\u002B76OJToWx7GX9QlQkR3GO9lQ18SVMhaIA8CWZkBwo4wOAXXnmw=="
+  "signature": "KjJYNznw74kV02MnOk8c6RGTYmAUNcCCSFJGwM7XwA4uwPxEMLMsx3xUys\u002Bn0PjJJMNkRFgXnjBLEOQVYyofBQ=="
 }
