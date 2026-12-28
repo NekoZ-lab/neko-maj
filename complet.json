@@ -1,15 +1,47 @@
 {
   "product": "complet",
-  "version": "1.3.3",
+  "version": "2.0.0",
   "fr": [
-    "Neko peut vous pr\u00E9venir au d\u00E9marrage quand une nouvelle version existe, si vous l\u0027acceptez.",
-    "Mise \u00E0 jour en un clic \u00E0 partir du ZIP t\u00E9l\u00E9charg\u00E9. Vos comptes, vos jeux et vos r\u00E9glages restent en place.",
-    "Une copie de vos donn\u00E9es est faite avant chaque mise \u00E0 jour. Si la nouvelle version ne s\u0027ouvre pas, l\u0027ancienne revient."
+    "Shield : une alerte rouge met les nouveaux lancements en pause jusqu\u0027\u00E0 votre confirmation. \u00AB Avertissement \u00BB ou \u00AB warning \u00BB seuls restent en orange, sans pause.",
+    "L\u0027arr\u00EAt d\u0027urgence annule aussi les comptes en attente qui n\u0027ont pas encore ouvert de page, sans fermer les clients actifs.",
+    "Option de lancement progressif, d\u00E9sactiv\u00E9e par d\u00E9faut : 15 secondes entre deux tours, et m\u00E9moire rev\u00E9rifi\u00E9e avant l\u0027ouverture de la page.",
+    "Les pauses de s\u00E9curit\u00E9 sont conserv\u00E9es lors des restaurations et des red\u00E9marrages.",
+    "Les comptes secondaires restent en priorit\u00E9 r\u00E9duite apr\u00E8s le d\u00E9part du principal si ce r\u00E9glage est activ\u00E9. Les gains r\u00E9els d\u00E9pendent de la configuration et des jeux.",
+    "Diagnostic local partageable : utilisation CPU, RAM, GPU et m\u00E9moire vid\u00E9o, relev\u00E9s r\u00E9cents sans nom de compte ni de jeu, aper\u00E7u avant enregistrement.",
+    "Les journaux repartent sur une nouvelle ligne apr\u00E8s une \u00E9criture interrompue ; les nouveaux \u00E9v\u00E9nements ne sont plus coll\u00E9s \u00E0 la ligne ab\u00EEm\u00E9e.",
+    "Lorsque l\u0027adaptation de charge est d\u00E9sactiv\u00E9e, aucune observation facultative du premier plan n\u0027est effectu\u00E9e.",
+    "Les sauvegardes incompl\u00E8tes indiquent les cat\u00E9gories ab\u00EEm\u00E9es et les cons\u00E9quences, sans exposer de noms ni chemins.",
+    "Apr\u00E8s un arr\u00EAt brutal, le gardien peut r\u00E9essayer la restitution d\u0027une fen\u00EAtre temporairement indisponible, avec v\u00E9rification d\u0027identit\u00E9 \u00E0 chaque essai.",
+    "Biblioth\u00E8ques volumineuses : seules les fiches de la page demand\u00E9e sont pr\u00E9par\u00E9es, y compris les jeux \u00E0 plusieurs lieux.",
+    "Le Session Center limite les lectures de fen\u00EAtres et la page Profils r\u00E9utilise ses cartes inchang\u00E9es.",
+    "Le suivi du processeur, de la carte graphique et de sa m\u00E9moire r\u00E9utilise les mesures disponibles. En mode \u00E9conomie, les captures facultatives sont limit\u00E9es en arri\u00E8re-plan.",
+    "Les miniatures facultatives utilisent une conversion plus rapide, sans modifier la capture source.",
+    "Le tableau de bord \u00E9vite les observations redondantes et le tableau de comparaison reste inchang\u00E9 tant que ses mesures ne changent pas.",
+    "Le journal r\u00E9utilise ses lignes d\u0027affichage inchang\u00E9es et ne relit pas deux fois le m\u00EAme instantan\u00E9.",
+    "R\u00E9sum\u00E9 lisible du diagnostic en fran\u00E7ais et anglais, sans changer le JSON enregistr\u00E9.",
+    "Commandes principales et modes de performance mieux identifi\u00E9s pour le clavier et les lecteurs d\u0027\u00E9cran ; rep\u00E8res de focus visibles.",
+    "\u00C0 savoir : le mode \u00AB compte principal dans Neko \u00BB n\u0027a pas encore \u00E9t\u00E9 essay\u00E9 avec un vrai client Roblox."
   ],
   "en": [
-    "Neko can tell you at startup when a new version exists, if you agree.",
-    "One-click update from the downloaded ZIP. Your accounts, games and settings stay in place.",
-    "Your data is copied before each update. If the new version does not open, the old one comes back."
+    "Shield: a red alert pauses new launches until you confirm. The words \u201Cwarning\u201D or \u201Cavertissement\u201D alone stay orange, without a pause.",
+    "Emergency stop also cancels waiting accounts that have not opened a page yet, without closing active clients.",
+    "Optional progressive launch, off by default: 15 seconds between launch turns, and memory checked again before opening the page.",
+    "Safety pauses are kept through restores and restarts.",
+    "Secondary accounts stay at reduced priority after the main account stops playing if that setting is enabled. Actual gains depend on hardware and games.",
+    "Shareable local diagnostic: CPU, RAM, GPU and video memory, recent readings without account or game names, preview before saving.",
+    "Logs start on a new line after an interrupted write; new events no longer attach to the damaged line.",
+    "When adaptive load is disabled, optional foreground observation is skipped.",
+    "Incomplete backups show the affected categories and consequences, without exposing names or paths.",
+    "After an unexpected shutdown, the guardian can retry returning a temporarily unavailable window, checking identity at every attempt.",
+    "Large libraries prepare only the cards on the requested page, including games with multiple places.",
+    "The Session Center limits window queries and Profiles reuses unchanged cards.",
+    "CPU, graphics card and graphics memory monitoring reuses available readings. Optional captures are limited in the background in economy mode.",
+    "Optional thumbnails use faster conversion without modifying the source image.",
+    "The dashboard skips redundant observations and the comparison table stays unchanged until its measurements change.",
+    "The log view reuses unchanged rows and avoids reading the same snapshot twice.",
+    "Readable diagnostic summary in French and English without changing the saved JSON.",
+    "Key controls and performance modes have clearer keyboard and screen-reader labels and visible focus indicators.",
+    "Good to know: the \u201Cmain account in Neko\u201D mode has not been tried with a real Roblox client yet."
   ],
-  "signature": "xvxMCuJJNbx1B5S2BNBeZeghkOgvcloHVuSY/rzmA7I8mU0uwiJqs\u002BmklQDt4Fr8QkToBHVZYXAxgfy9Pl2vBA=="
+  "signature": "Cf02a829D9OPJ2PYX6RnAaYdu4piKw4q1IN4WbAqMuR8/Tfvz69fifZu9Z7ruo/\u002BNSREnxr\u002BQfbPGdTLIr85Iw=="
 }
